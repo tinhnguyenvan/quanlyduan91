@@ -293,3 +293,7 @@ composer lint           # định dạng PHP bằng Pint
 2. Lõi dữ liệu: dự án, công việc, phòng ban, nhân sự, thu chi, phân quyền
 3. Lưu trữ tài liệu, nhắc hạn theo lịch, bot Telegram
 4. Trợ lý AI (Laravel AI SDK), bot Zalo
+
+## Giấy phép
+
+Phần mềm phát hành theo giấy phép [MIT](LICENSE): bạn được tự do dùng, sửa và phân phối lại, miễn là giữ nguyên thông báo bản quyền.

@@ -1,11 +1,13 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/vue-starter-kit",
+    "name": "tinhnguyenvan/quanlyduan91",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Quản lý dự án 91: phần mềm quản lý dự án mã nguồn mở (Laravel, Inertia, Vue).",
     "keywords": [
         "laravel",
-        "framework"
+        "inertia",
+        "vue",
+        "project-management"
     ],
     "license": "MIT",
     "require": {
